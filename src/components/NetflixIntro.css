@@ -1,0 +1,35 @@
+.intro-container {
+  height: 100vh;
+  width: 100%;
+  background: black;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+.intro-logo {
+  color: #e50914;
+  font-size: 6rem;
+  font-weight: bold;
+  letter-spacing: 8px;
+
+  text-shadow:
+    0 0 10px rgba(229, 9, 20, 0.8),
+    0 0 20px rgba(229, 9, 20, 0.8),
+    0 0 40px rgba(229, 9, 20, 0.8);
+
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.05);
+  }
+}
